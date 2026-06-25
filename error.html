@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* EDUCATION SECTION */
+.education {
+    padding: 60px 10%;
+    text-align: center;
+    background: #f8f8f8;
+}
+
+.education h2 {
+    font-size: 35px;
+    margin-bottom: 40px;
+    color: #111;
+}
+
+.education-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.edu-card {
+    width: 300px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.edu-card:hover {
+    transform: translateY(-5px);
+}
+
+.edu-card h3 {
+    color: #ff4f8b;
+    margin-bottom: 10px;
+}
+
+.edu-card p {
+    margin: 5px 0;
+    color: #444;
+}
+
+.edu-card span {
+    color: #777;
+    font-size: 14px;
+}
+
+
+/* CONTACT SECTION */
+.contact {
+    padding: 60px 10%;
+    text-align: center;
+    background: #fff;
+}
+
+.contact h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+    color: #111;
+}
+
+.contact-form {
+    max-width: 800px;
+    margin: auto;
+}
+
+.input-box {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.input-box input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+    font-size: 16px;
+}
+
+.contact-form textarea {
+    resize: none;
+    margin-bottom: 20px;
+}
+
+.contact-form button {
+    background: #ff4f8b;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.contact-form button:hover {
+    background: #e63e77;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px) {
+    .input-box {
+        flex-direction: column;
+    }
+
+    .education-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+    </style>
+</head>
+<body>
+    <!-- EDUCATION SECTION -->
+<section class="education" id="education">
+    <h2>EDUCATION</h2>
+
+    <div class="education-container">
+
+        <div class="edu-card">
+            <h3>Diploma</h3>
+            <p><b>Computer Engineering</b></p>
+            <p>Government Polytechnic Pune</p>
+            <span>2017 - 2020</span>
+        </div>
+
+        <div class="edu-card">
+            <h3>Bachelor's Degree</h3>
+            <p><b>B.Sc. (Information Technology)</b></p>
+            <p>Savitribai Phule Pune University</p>
+            <span>2020 - 2023</span>
+        </div>
+
+        <div class="edu-card">
+            <h3>Master's Degree</h3>
+            <p><b>M.Sc. (Computer Science)</b></p>
+            <p>Savitribai Phule Pune University</p>
+            <span>2023 - 2025</span>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+    <h2>CONTACT ME</h2>
+
+    <form class="contact-form">
+        <div class="input-box">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+        </div>
+
+        <textarea rows="5" placeholder="Your Message"></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+</body>
+</html>
